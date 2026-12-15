@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="GW logo - Gift Wabai">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d5ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<circle cx="120" cy="120" r="112" fill="#0b0614"/><circle cx="120" cy="120" r="112" fill="none" stroke="url(#g)" stroke-width="5"/>
+<circle cx="120" cy="120" r="96" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="4 8" opacity=".7"/>
+<path d="M52 150 L78 78 L104 138 L120 92 L136 138 L162 78 L188 150" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="52" r="7" fill="#facc15"/><text x="120" y="196" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="url(#g2)" text-anchor="middle" letter-spacing="6">GIFT WABAI</text>
+<text x="120" y="216" font-family="Arial, sans-serif" font-size="10" fill="#c4b5fd" text-anchor="middle" letter-spacing="3">CALM MIND • BIG DREAMS • REAL WORK</text></svg>
